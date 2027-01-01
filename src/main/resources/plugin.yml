@@ -1,0 +1,8 @@
+name: TeamPlugin
+version: 1.0.0
+main: me.team.TeamPlugin
+api-version: '26.4'
+commands:
+  팀:
+    description: 팀 메뉴
+    usage: /팀 [만들기 <이름> | 탈퇴 | 삭제 <이름>]
